@@ -1,0 +1,12 @@
+const express = require("express");
+const router = express.Router();
+
+// Example test route
+router.get("/", (req, res) => {
+  res.json({
+    success: true,
+    message: "Profile route working",
+  });
+});
+
+module.exports = router;
